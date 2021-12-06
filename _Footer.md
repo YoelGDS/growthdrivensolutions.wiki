@@ -1,0 +1,1 @@
+(c) All Rights Reserved - Growth Driven Solutions - Jerusalem Israel 2021
